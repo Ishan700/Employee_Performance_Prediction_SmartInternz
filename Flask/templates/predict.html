@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Predict Productivity</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <nav>
+        <h1>Employee Productivity Prediction Using ML</h1>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="about.html">About</a>
+            <a href="/predict">Predict</a>
+        </div>
+    </nav>
+
+    <div class="form-section" style="background-image: url('/static/background3.webp');">
+        <form action="/predict_data" method="post">
+            <div class="form-left">
+                <input type="text" placeholder="quarter" required name="quarter">
+                <input type="text" placeholder="day" required name="day">
+                <input type="text" placeholder="targeted_productivity" required name="targeted_productivity">
+                <input type="text" placeholder="over_time" required name="over_time">
+                <input type="text" placeholder="idle_time" required name="idle_time">
+                <input type="text" placeholder="no_of_style_change" required name="no_of_style_change">
+                <input type="text" placeholder="month" required name="month">
+            </div>
+            <div class="form-right">
+                <input type="text" placeholder="department" required name="department">
+                <input type="text" placeholder="team" required name="team">
+                <input type="text" placeholder="smv" required name="smv">
+                <input type="text" placeholder="incentive" required name="incentive">
+                <input type="text" placeholder="idle_men" required name="idle_men">
+                <input type="text" placeholder="no_of_workers" required name="no_of_workers">
+            </div>
+            <button type="submit">SUBMIT</button>
+        </form>
+    </div>
+</body>
+</html>
